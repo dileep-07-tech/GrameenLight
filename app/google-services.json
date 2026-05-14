@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "349508397808",
+    "project_id": "grameen-light-ee556",
+    "storage_bucket": "grameen-light-ee556.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349508397808:android:1553e9a3eb3498a1e4b035",
+        "android_client_info": {
+          "package_name": "com.grameenlight"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7DHJ4sBPtWjPnhuSZehTKv8nE26YCc38"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
